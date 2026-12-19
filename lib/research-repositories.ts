@@ -44,4 +44,8 @@ export const researchRepositorySources = [
     repository: "jfairfaxball-348/Homology-Homotopy-and-Applications",
     ref: "main",
   },
+  {
+    repository: "jfairfaxball-348/snake-in-a-box",
+    ref: "main",
+  },
 ] as const satisfies readonly ResearchRepositorySource[];
